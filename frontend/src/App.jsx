@@ -5,7 +5,7 @@ import Agent from './pages/Agent'
 
 export default function App() {
 	return (
-		<div className="min-h-screen bg-gray-50">
+		<div className="min-h-screen bg-gradient-to-b from-teal-50 to-orange-50">
 			<nav className="bg-white border-b px-4 py-3 flex gap-4 sticky top-0 z-10">
 				<Link to="/" className="font-semibold">MyTasker</Link>
 				<Link to="/submit" className="text-blue-600">Submit Task</Link>

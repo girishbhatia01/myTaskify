@@ -1,6 +1,6 @@
 import express from 'express';
 import dotenv from 'dotenv';
-dotenv.config({ path: './.env' });
+dotenv.config();
 console.log('Current working directory:', process.cwd());
 console.log('Dotenv config result:', dotenv.config());
 import cors from 'cors';

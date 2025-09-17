@@ -50,14 +50,14 @@ export default function AdminPanel() {
 	if (loading) return <p>Loading...</p>
 	return (
 		<div className="space-y-6">
-			{error && <div className="text-red-600">{error}</div>}
+			{error ? (<div className="text-red-600">{error}</div>) : (<div className="text-green-600">Welcome Admin </div>)}
 
 			<section className="bg-white border rounded p-4">
 				<h2 className="font-semibold mb-3">Manage Agents</h2>
 				<AgentForm onAdd={addAgent} />
 				<ul className="mt-3 space-y-1">
 					{agents.map(a => (
-						<li key={a._id} className="text-sm text-gray-700">Agent name are{a.name} - {a.email}</li>
+						<li key={a._id} className="text-sm text-gray-700">Agent name is {a.name} and email is {a.email}</li>
 					))}
 				</ul>
 			</section>
